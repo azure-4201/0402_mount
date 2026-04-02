@@ -1,0 +1,61 @@
+#skill {
+}
+.skill_inner {
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+}
+.skill_title {
+  /* sticky : 원하는 위치에 고정시킬수 있음 */
+  position: sticky;
+  top: 70px;
+  left: 0;
+
+  width: 48%;
+  height: 5vw;
+
+  font-size: 4vw;
+  font-family: var(--mainEng-font);
+  font-weight: 900;
+  text-transform: uppercase;
+  color: var(--black100);
+  border-bottom: 0.4vw solid var(--black);
+}
+.skill_desc {
+  width: 48%;
+}
+.skill_desc span {
+  font-size: 5vw;
+  line-height: 1;
+  font-weight: 700;
+}
+.skill_desc h3 {
+  font-size: 1.5rem;
+  text-decoration: underline;
+  text-underline-position: under;
+}
+.skill_desc p {
+  font-size: 1.25rem;
+  margin-bottom: 30vh;
+}
+
+/* media */
+@media (max-width: 800px) {
+  .skill_inner {
+    flex-direction: column;
+  }
+  .skill_title {
+    width: 100%;
+    margin-bottom: 10vw;
+    font-size: 30px;
+    height: auto;
+    background: var(--mainBg-color);
+    top: 68px;
+  }
+  .skill_desc {
+    width: 100%;
+  }
+  .skill_desc span {
+    font-size: 20vw;
+  }
+}
